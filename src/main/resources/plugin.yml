@@ -1,0 +1,12 @@
+name: HardcoreEgg
+version: '1.0'
+main: me.hc.egg.HardcoreEgg
+api-version: '1.21'
+commands:
+  hc:
+    description: HardcoreEgg admin
+    usage: "/hc reload | /hc unban <name>"
+    permission: hardcoreegg.admin
+permissions:
+  hardcoreegg.admin:
+    default: op

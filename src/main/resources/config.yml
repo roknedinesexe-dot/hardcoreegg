@@ -1,0 +1,22 @@
+# الألوان بصيغة MiniMessage
+# المتغيرات: <player> <cause> <world> <x> <y> <z> <date>
+ban-message:
+  - "<dark_red><bold>☠ انتهت رحلتك ☠"
+  - ""
+  - "<red>يا <yellow><player></yellow>، مت مرة وحدة وهذي كانت الأخيرة"
+  - "<gray>السبب: <white><cause>"
+  - "<gray>مكان الموت: <white><world> <x> <y> <z>"
+  - "<gray>التاريخ: <white><date>"
+  - ""
+  - "<light_purple>أملك الوحيد: أحد يحط بيضة التنين في مكان موتك"
+
+death-broadcast: "<dark_red>☠ <yellow><player></yellow> <red>مات وتبند! مكانه: <white><world> <x> <y> <z>"
+ritual-start: "<light_purple>بدأت طقوس إحياء <yellow><player></yellow>.. احموا البيضة <seconds> ثانية!"
+ritual-cancel: "<red>انقطعت طقوس إحياء <yellow><player></yellow>، البيضة انشالت"
+ritual-success: "<green><bold>✦ <player> رجع للحياة! ✦"
+
+revive-seconds: 60
+# المسافة المسموحة بين البيضة ومكان الموت (بالبلوكات)
+radius: 3
+# ترجع البيضة كغرض بعد نجاح الإحياء
+drop-egg-after-revive: true
